@@ -3,6 +3,8 @@
 const Review = require("../models/review");
 
 // TODO P2.1 · create(data): crea la reseña · findByBooking(bookingId): busca la reseña de una reserva (o null)
+create = (data) => Review.create(data)
+findByBooking = (bookingId) => Review.findOne({ bookingId })
 const create = async (data) => null;
 const findByBooking = async (bookingId) => null;
 
